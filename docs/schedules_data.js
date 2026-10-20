@@ -29,9 +29,9 @@ const HIKALAO_SCHEDULE = {
         "ip2_opettajat": "MaFyKe (Y168), ÄI (Y206)"
     },
     45: {
-        "ap_opettajat": "MaFyKe (Y168), ÄI (Y206), EN (Y207)",
-        "ip1_opettajat": "MaFyKe (Y168), ÄI (Y206), EN (Y207)",
-        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y206), EN (Y207)"
+        "ap_opettajat": "MaFyKe (Y168), EN (Y207)",
+        "ip1_opettajat": "MaFyKe (Y168), EN (Y207)",
+        "ip2_opettajat": "MaFyKe (Y168), EN (Y207)"
     },
     46: {
         "ap_opettajat": "MaFyKe (Y168), EN (Y207)",

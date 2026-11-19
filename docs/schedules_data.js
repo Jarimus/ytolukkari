@@ -190,7 +190,7 @@ const NYO_SCHEDULE = {
     },
     47: {
         "ap_opettajat": "Jari, Kristina",
-        "ip1_opettajat": "Tiina, Jari",
+        "ip1_opettajat": "Tiina, Jari, Kristina",
     },
     48: {
         "ap_opettajat": "Tiina, Jari, Meri, Kristina",

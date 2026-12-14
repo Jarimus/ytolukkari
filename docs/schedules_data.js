@@ -210,28 +210,32 @@ const NYO_SCHEDULE = {
     "ruokailu_kello": "11:30 - 12:30",
     "ip1_kello": "12:30 - 15:00",
     "ip2_kello": "",
-    45: {
-        "ap_opettajat": "Tiina, Jari, Jaana, Kristina",
-        "ip1_opettajat": "Tiina, Jari, Jaana",
+    7: {
+        "ap_opettajat": "Jari, Jaana, Tiina, Kristina, Meri",
+        "ip1_opettajat": "Jari, Jaana, Tiina, Kristina, Meri",
     },
-    46: {
-        "ap_opettajat": "Tiina, Jari, Meri",
-        "ip1_opettajat": "Tiina, Meri, Kristina",
+    9: {
+        "ap_opettajat": "Jaana, Tiina, Meri",
+        "ip1_opettajat": "Jari, Jaana, Meri",
     },
-    47: {
-        "ap_opettajat": "Jari, Kristina",
-        "ip1_opettajat": "Tiina, Jari, Kristina",
+    10: {
+        "ap_opettajat": "Jari, Jaana, Meri",
+        "ip1_opettajat": "Jari, Jaana, Tiina, Meri",
     },
-    48: {
-        "ap_opettajat": "Tiina, Jari, Meri, Kristina",
-        "ip1_opettajat": "Tiina, Jari, Meri, Kristina",
+    11: {
+        "ap_opettajat": "Tiina, Kristina, Meri",
+        "ip1_opettajat": "Jari, Tiina, Kristina, Meri",
     },
-    49: {
-        "ap_opettajat": "Jari, Meri, Jaana",
-        "ip1_opettajat": "Tiina, Jari, Meri",
+    12: {
+        "ap_opettajat": "Jari, Kristina, Meri",
+        "ip1_opettajat": "Tiina, Kristina, Meri",
     },
-    50: {
-        "ap_opettajat": "Tiina, Meri, Jaana, Kristina",
-        "ip1_opettajat": "Tiina, Jari, Jaana, Kristina",
+    19: {
+        "ap_opettajat": "Jari, Tiina, Kristina, Meri",
+        "ip1_opettajat": "Jari, Jaana, Tiina, Kristina, Meri",
+    },
+    21: {
+        "ap_opettajat": "Jari, Jaana, Tiina, Meri",
+        "ip1_opettajat": "Jari, Jaana, Kristina, Meri",
     },
 };

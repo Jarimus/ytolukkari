@@ -100,58 +100,55 @@ const SOTE_SCHEDULE = {
     "ruokailu_kello": "11:00 - 11:45",
     "ip1_kello": "11:30 - 13:00",
     "ip2_kello": "13:15 - 14:30",
-    40: {
-        "ap_opettajat": "MaFyKe (Y168), ÄI (Y166), RU (Y203)",
+    12: {
+        "ap_opettajat": "ÄI (Y166), RU (Y168)",
+        "ip1_opettajat": "MaFyKe (Y168), RU (Y166)",
+        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166)"
+    },
+    13: {
+        "ap_opettajat": "ÄI (Y166), RU (168)",
         "ip1_opettajat": "MaFyKe (Y168), ÄI (Y166)",
-        "ip2_opettajat": "MaFyKe (Y168), EN (Y203)"
+        "ip2_opettajat": "MaFyKe (Y168), RU (Y166)"
     },
-    41: {
-        "ap_opettajat": "MaFyKe (Y168), RU (Y203)",
-        "ip1_opettajat": "MaFyKe (Y168), ÄI (166)",
-        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y202)"
+    14: {
+        "ap_opettajat": "ÄI (Y166), RU (168)",
+        "ip1_opettajat": "MaFyKe (Y168), ÄI (Y166)",
+        "ip2_opettajat": "MaFyKe (Y168), RU (Y166)"
     },
-    43: {
-        "ap_opettajat": "EN (Y203)",
-        "ip1_opettajat": "MaFyKe (Y168)",
-        "ip2_opettajat": "ÄI (Y166)"
+    15: {
+        "ap_opettajat": "MaFyKe (Y168), EN (Y166)",
+        "ip1_opettajat": "MaFyKe (Y168), EN (Y166)",
+        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166)"
     },
-    44: {
-        "ap_opettajat": "EN (Y203)",
-        "ip1_opettajat": "MaFyKe (Y168)",
-        "ip2_opettajat": "Ei opettajia vanhoille"
+    16: {
+        "ap_opettajat": "MaFyKe (Y168), EN (Y166)",
+        "ip1_opettajat": "MaFyKe (Y168), ÄI (Y166)",
+        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166)"
     },
-    45: {
-        "ap_opettajat": "Ei opettajia vanhoille",
+    17: {
+        "ap_opettajat": "MaFyKe (Y168), EN (Y166)",
+        "ip1_opettajat": "MaFyKe (Y168), EN (Y166)",
+        "ip2_opettajat": "RU (Y168), EN (Y166)"
     },
-    46: {
-        "ap_opettajat": "EN (Y203)",
-        "ip1_opettajat": "MaFyKe (Y168)",
-        "ip2_opettajat": "Ei opettajia vanhoille"
-    },
-    47: {
-        "ap_opettajat": "Ei opettajia vanhoille",
-        "ip1_opettajat": "MaFyKe (Y168)",
-        "ip2_opettajat": "Ei opettajia vanhoille"
-    },
-    48: {
+    18: {
         "ap_opettajat": "MaFyKe (Y168)",
-        "ip1_opettajat": "ÄI (Y166)",
-        "ip2_opettajat": "Ei opettajia vanhoille"
+        "ip1_opettajat": "RU (Y168), ÄI (Y166)",
+        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166)"
     },
-    49: {
-        "ap_opettajat": "MaFyKe (Y168)",
-        "ip1_opettajat": "ÄI (Y166)",
-        "ip2_opettajat": "Ei opettajia vanhoille"
+    19: {
+        "ap_opettajat": "MaFyKe (Y168), RU (Y166)",
+        "ip1_opettajat": "MaFyKe (Y168), ÄI (Y166)",
+        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166)"
     },
-    50: {
-        "ap_opettajat": "MaFyKe (Y168)",
-        "ip1_opettajat": "ÄI (Y166)",
-        "ip2_opettajat": "Ei opettajia vanhoille"
+    20: {
+        "ap_opettajat": "EN (Y168), ÄI (Y166)",
+        "ip1_opettajat": "MaFyKe (Y168), ÄI (Y166), EN (Y165)",
+        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166)"
     },
-    51: {
-        "ap_opettajat": "MaFyKe (Y168), ÄI (Y166), EN (Y203), RU (Y203)",
-        "ip1_opettajat": "MaFyKe (Y168), ÄI (Y166), EN (Y203), RU (Y203)",
-        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166), EN (Y203), RU (Y203)"
+    21: {
+        "ap_opettajat": "MaFyKe (Y168), EN (Y165)",
+        "ip1_opettajat": "MaFyKe (Y168), ÄI (Y166), EN (Y165)",
+        "ip2_opettajat": "MaFyKe (Y168), ÄI (Y166)"
     },
 };
 
